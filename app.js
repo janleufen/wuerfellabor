@@ -155,7 +155,7 @@ function startChart() {
         y: {
           min: 0,
           max: 100,
-          title: { display: true, text: "Wahrscheinlichkeit", color: "#000", font: { family: "DM Mono", size: 17 } },
+          title: { display: true, text: "Relative Häufigkeit", color: "#000", font: { family: "DM Mono", size: 17 } },
           grid: { color: "#000", lineWidth: 1 },
           border: { color: "#000", width: 1 },
           ticks: { stepSize: 10, color: "#000", font: { family: "DM Mono", size: 15 }, callback: (value) => `${Math.round(Number(value) / 10)}/10` },
